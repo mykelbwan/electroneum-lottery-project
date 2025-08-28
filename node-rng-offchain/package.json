@@ -1,0 +1,16 @@
+{
+  "name": "electroneum-rng-offchain",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1",
+  "dependencies": {
+    "@dotenvx/dotenvx": "^1.49.0",
+    "ethers": "^6.15.0",
+    "pnpm": "^10.15.0"
+  }
+}
